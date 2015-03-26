@@ -1,7 +1,7 @@
 The Binary.com White Label program allows affiliates to create their own branded versions of the Binary.com platform.
 
 This is a tech guide on how to implement the branded version. 
-For a high-level overview of what our White Label program is, [read here](https://www.binary.com/white-labels).
+For a high-level overview, read about our [White Label program](https://www.binary.com/white-labels).
 
 ## Initial Setup
 
@@ -19,7 +19,7 @@ The folder contains the logo and other branding and miscellaneous image resource
 
 You can find all style files in folder:
 
-    src/sass/
+    /src/sass/
 
 We use SASS to better manage the styling process. The layout grid system is [Griddle](http://gridle.org/)
 
@@ -29,9 +29,13 @@ You would want to start with the _constants.scss file, which contains many base 
 
 The folder contains all the templates from which the site's html is generated. You will need to change the relevant files in order to change branding and content.
 
-    /templates/haml/ - contains templates in [HAML](http://haml.info/) format
+Templates in [HAML](http://haml.info/) format:
 
-    /templates/toolkit/ - contains templates using [Template Toolkit](http://www.template-toolkit.org/)
+    /templates/haml/
+
+Templates using [Template Toolkit](http://www.template-toolkit.org/):
+
+    /templates/toolkit/ - contains 
 
 ## Previewing Style Changes
 
