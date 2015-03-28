@@ -1,5 +1,11 @@
 ## Header
 
+* One-line header, about 80-100px in height
+* Use only the logo, not the text and slogan
+* Language picker from just a flag (better for mobile)
+* No login + password fields, Login button + dialog
+* Can work in a single line even on a phone
+
 #### Apple
 ![](http://tech.binary.com/images/ux/apple-header.png)
 #### Facebook
