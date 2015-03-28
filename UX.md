@@ -65,6 +65,11 @@
 
 # App-like layout for 'Trade'
 
+* Chart is the main focus, always visible
+* Trade controls to the right of the chart
+* Chart shows additional info depending on what trade settings are currently selected
+
+
 ![](http://tech.binary.com/images/ux/iqoption.png)
 ![](http://tech.binary.com/images/ux/sirix.png)
 ![](http://tech.binary.com/images/ux/spotware.png)
