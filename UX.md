@@ -31,6 +31,7 @@
 
 * All buttons - a single color, either brand blue or brand orange (orange seems to work better)
 * or main button - a brand color, all other buttons - light color
+* can also have subtle gradient and slight border
 
 #### Google Tag Manager Form
 ![](http://tech.binary.com/images/ux/gtm-form.png)
