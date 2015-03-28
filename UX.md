@@ -19,6 +19,9 @@
 * All buttons - a single color, either brand blue or brand orange (orange seems to work better)
 * or main button - a brand color, all other buttons - light color
 
+![](http://tech.binary.com/images/ux/gtm-form.png)
+![](http://tech.binary.com/images/ux/trello-buttons.png)
+
 ## Titles
 
 # App-like layout for 'Trade'
@@ -29,11 +32,11 @@
 
 
 
-
+## Modal Dialogs
 
 ![](http://tech.binary.com/images/ux/gtm-dialog.png)
-![](http://tech.binary.com/images/ux/gtm-form.png)
-![](http://tech.binary.com/images/ux/inbox-profile-menu.png)
-![](http://tech.binary.com/images/ux/trello-buttons.png)
 ![](http://tech.binary.com/images/ux/twitter-dialog.png)
+
+## Profile Menu
+![](http://tech.binary.com/images/ux/inbox-profile-menu.png)
 ![](http://tech.binary.com/images/ux/twitter-profile-menu.png)
