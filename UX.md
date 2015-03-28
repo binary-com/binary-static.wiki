@@ -1,6 +1,10 @@
 ## Three Page Types
 ![](http://tech.binary.com/images/ux/3-page-types.png)
 
+* Landing Page - can be more flexible with style and have unique elements. Main goal - high conversion rate. Header sizes can be unique, style should be similar but not necessarily the same as the rest of the site.
+* Content Page - Very uniform style throughout all content pages. Focus on very few styles.
+* App Page - replace current 'Trade' page. Full width and height, behaves like an app, not like the rest of the site.
+
 ## Header
 
 * One-line header, about 80-100px in height
