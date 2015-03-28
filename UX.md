@@ -42,11 +42,11 @@
 * Single color
 * Typographic scale 
 
-    n is scale factor
-    text size = base
-    h1 = n ^ 3 * base
-    h2 = n ^ 2 * base
-    h3 = n * base
+        n is scale factor
+        text size = base
+        h1 = n ^ 3 * base
+        h2 = n ^ 2 * base
+        h3 = n * base
 
 ## Modal Dialogs
 
