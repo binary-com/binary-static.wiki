@@ -1,3 +1,6 @@
+## Three Page Types
+![](http://tech.binary.com/images/ux/3-page-types.png)
+
 ## Header
 
 * One-line header, about 80-100px in height
