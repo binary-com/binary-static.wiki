@@ -17,7 +17,7 @@
 #### Trello
 ![](http://tech.binary.com/images/ux/trello-header.png)
 
-#### Binary?
+#### Binary
 ![](http://tech.binary.com/images/ux/binary-new-header.png)
 
 ## Buttons
@@ -25,24 +25,39 @@
 * All buttons - a single color, either brand blue or brand orange (orange seems to work better)
 * or main button - a brand color, all other buttons - light color
 
+#### Google Tag Manager Form
 ![](http://tech.binary.com/images/ux/gtm-form.png)
+#### Trello Buttons
 ![](http://tech.binary.com/images/ux/trello-buttons.png)
 
 ## Titles
+
+* Single color
+* Typographic scale 
+
+    n is scale factor
+    text size = base
+    h1 = n ^ 3 * base
+    h2 = n ^ 2 * base
+    h3 = n * base
+
+## Modal Dialogs
+
+#### Google Tag Manager Dialog
+![](http://tech.binary.com/images/ux/gtm-dialog.png)
+#### Twitter Dialog
+![](http://tech.binary.com/images/ux/twitter-dialog.png)
+
+## Rich Info Profile Menu
+
+#### Google Profile Menu
+![](http://tech.binary.com/images/ux/inbox-profile-menu.png)
+#### Twitter Profile Menu
+![](http://tech.binary.com/images/ux/twitter-profile-menu.png)
+
 
 # App-like layout for 'Trade'
 
 ![](http://tech.binary.com/images/ux/iqoption.png)
 ![](http://tech.binary.com/images/ux/sirix.png)
 ![](http://tech.binary.com/images/ux/spotware.png)
-
-
-
-## Modal Dialogs
-
-![](http://tech.binary.com/images/ux/gtm-dialog.png)
-![](http://tech.binary.com/images/ux/twitter-dialog.png)
-
-## Profile Menu
-![](http://tech.binary.com/images/ux/inbox-profile-menu.png)
-![](http://tech.binary.com/images/ux/twitter-profile-menu.png)
