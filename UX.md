@@ -51,11 +51,11 @@
 
 Proposed sizes, with base text size of 18px and scale of 1.333:
 
-        base text size = 18px
-        small text (legal) = 13.5px
-        h3 = 24px
-        h2 = 32px
-        h1 = 43px
+    base text size = 18px
+    small text (legal) = 13.5px
+    h3 = 24px
+    h2 = 32px
+    h1 = 43px
 
 ## Modal Dialogs
 
