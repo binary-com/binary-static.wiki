@@ -15,7 +15,8 @@ In order to work on your own version of the Binary.com Javascript and CSS, pleas
 You will also need to install the following on your development machine:
 
 - Ruby, RubyGems
-- Node.js and NPM
+- Sass version 3.3.13 (`gem install sass -v 3.3.13`)
+- Node.js and NPM (see <https://github.com/joyent/node/wiki/Installing-Node.js-via-package-manager>)
 
 After you have made your code edits, you can run the Javascript and CSS minification by doing:
 
