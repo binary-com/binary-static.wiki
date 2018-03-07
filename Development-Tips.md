@@ -1,1 +1,1 @@
-- 
+- `data-show` attribute controls element visibility based on current landing company, metatrader availability, logged in status [FILE](https://github.com/binary-com/binary-static/blob/master/src/javascript/app/common/content_visibility.js)
