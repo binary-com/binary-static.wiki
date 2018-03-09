@@ -1,3 +1,3 @@
 - `data-show` attribute controls element visibility based on current landing company, metatrader availability, logged in status. ([content_visibility.js](https://github.com/binary-com/binary-static/blob/master/src/javascript/app/common/content_visibility.js))
 
-- `data-anchor` attribute that works like anchor link using URL params. Created because hash was already used by MenuSelector. ([scroll_to_anchor.js](https://github.com/binary-com/binary-static/blob/master/src/javascript/_common/scroll_to_anchor.js))
+- `data-anchor` attribute that works like anchor link. Uses URL param instead of hash. Created because hash was already used by MenuSelector. ([scroll_to_anchor.js](https://github.com/binary-com/binary-static/blob/master/src/javascript/_common/scroll_to_anchor.js))
