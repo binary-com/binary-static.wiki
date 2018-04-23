@@ -1,5 +1,5 @@
 ## DataTable
-Stateful component. Inspired by [Ant table API](https://ant.design/components/table/#How-To-Use).
+Inspired by [Ant table API](https://ant.design/components/table/#How-To-Use).
 
 #### `DataTable` API
 Property | Description | Type | Default
