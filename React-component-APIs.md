@@ -1,4 +1,4 @@
-## DataTable
+# DataTable
 Inspired by [Ant table API](https://ant.design/components/table/#How-To-Use).
 
 #### `DataTable` API
