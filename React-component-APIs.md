@@ -1,7 +1,7 @@
 # DataTable
 Inspired by [Ant table API](https://ant.design/components/table/#How-To-Use).
 
-#### `DataTable` API
+### `DataTable` API
 Property | Description | Type | Default
 --------  | -----------  | ----- | -----
 `data_source` | Array of all row objects | object[] | -
@@ -10,7 +10,7 @@ Property | Description | Type | Default
 `has_fixed_header` | Bool that controls fixed header | boolean | false
 
 
-#### How to use `DataTable`
+### How to use `DataTable`
 
 ```js
 const data_source = [
