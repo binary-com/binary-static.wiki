@@ -1,14 +1,16 @@
 ## DataTable
 Stateful component. Inspired by [Ant table API](https://ant.design/components/table/#How-To-Use).
 
-### Props:
-- `data_source` (array of all row objects)
-- `columns` (array of objects that configure columns)
-- `has_fixed_header` (bool that controls fixed header)
-- `footer` (object where key is `[dataIndex]`, and value is content)
+#### `DataTable` API
+Property | Description | Type | Default
+--------  | -----------  | ----- | -----
+`data_source` | Array of all row objects | object[] | -
+`columns` | Array of objects that configure columns | object[] | -
+`footer` | Object with `[dataIndex]: 'text'` key-value pairs | object | -
+`has_fixed_header` | Bool that controls fixed header | boolean | false
 
 
-### How to use `DataTable`
+#### How to use `DataTable`
 
 ```js
 const data_source = [
@@ -32,6 +34,9 @@ const columns = [
         dataIndex: 'second_name',
         // optional render cell function
         renderCell: (data, dataIndex, transaction) => {
+            // data - cell's text value (transaction[dataIndex])
+            // dataIndex - column's dataIndex ('second_name' in this case)
+            // transaction - row object
             // return a modified <td>
             return <td className={dataIndex} key={dataIndex}>{data}!!!</td>
         }
