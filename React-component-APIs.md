@@ -5,6 +5,7 @@ Stateful component. Inspired by [Ant table API](https://ant.design/components/ta
 - `dataSource` (array of all row objects)
 - `columns` (array of objects that configure columns)
 - `has_fixed_header` (bool that controls fixed header)
+- `footers` (object where key is `[dataIndex]`, and value is content)
 
 
 > `dataSource` prop value example:
