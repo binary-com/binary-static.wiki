@@ -32,12 +32,14 @@ const columns = [
     {
         title: 'Second name',
         dataIndex: 'second_name',
+
         // optional render cell function
         renderCell: (data, dataIndex, transaction) => {
             // data - cell's text value (transaction[dataIndex])
             // dataIndex - column's dataIndex ('second_name' in this case)
             // transaction - row object
             // return a modified <td>
+
             return <td className={dataIndex} key={dataIndex}>{data}!!!</td>
         }
     },
