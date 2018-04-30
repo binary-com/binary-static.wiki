@@ -7,8 +7,8 @@ Property | Description | Type | Default
 `data_source` | Array of all row objects | object[] | -
 `columns` | Array of objects that configure columns | object[] | -
 `footer` | Object with `[dataIndex]: 'text'` key-value pairs | object | -
-`has_fixed_header` | Bool that controls fixed header | boolean | -
-`is_full_width` | Applies max width styling to the table. Content is bounded by `$MAX_CONTAINER_WIDTH` sass constant, but row and header backgrounds span full width. | boolean | -
+`has_fixed_header` | Bool that controls fixed header | boolean | false
+`is_full_width` | Applies max width styling to the table. Content is bounded by `$MAX_CONTAINER_WIDTH` sass constant, but row and header backgrounds span full width. | boolean | false
 
 
 ### How to use `DataTable`
