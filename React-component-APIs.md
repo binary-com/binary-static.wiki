@@ -14,7 +14,7 @@ Property | Description | Type | Default
 ### How to use `DataTable`
 
 ```js
-const data_source = [
+const example_data_source = [
     {
         name: 'Bob',
         second_name: 'Marly',
@@ -25,7 +25,7 @@ const data_source = [
     },
 ];
 
-const columns = [
+const example_columns = [
     {
         title: 'Name',
         dataIndex: 'name',
@@ -46,14 +46,14 @@ const columns = [
     },
 ];
 
-const footer = {
+const example_footer = {
     second_name: 'second name footer text'
 };
 
 <DataTable
-    dataSource={data_source}
-    columns={columns}
-    footer={footer}
+    dataSource={example_data_source}
+    columns={example_columns}
+    footer={example_footer}
 />
 
 ```
@@ -64,3 +64,28 @@ Property | Description | Type | Default
 --------  | -----------  | ----- | -----
 `data_source` | Array of all row objects | object[] | -
 `Card` | React component that is passed values from `data_source[i]` as props. | component | -
+### How to use `CardList`
+```js
+const example_data_source = [
+    {
+        name: 'Bob',
+        second_name: 'Marly',
+    },
+    {
+        name: 'Rick',
+        second_name: 'Sanches',
+    },
+];
+
+const ExampleCard = ({ name, second_name }) => (
+    <div className='card'>
+        <span>{name}</span>
+        <span>{second_name}</span>
+    </div>
+);
+
+<CardList
+    data_source={example_data_source}
+    Card={ExampleCard}
+/>
+```
