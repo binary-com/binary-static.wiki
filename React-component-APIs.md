@@ -60,3 +60,7 @@ const footer = {
 
 # CardList
 ### `CardList` API
+Property | Description | Type | Default
+--------  | -----------  | ----- | -----
+`data_source` | Array of all row objects | object[] | -
+`Card` | React component that is passed values from `data_source[i]` as props. | component | -
