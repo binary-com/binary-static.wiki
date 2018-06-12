@@ -1,4 +1,3 @@
-# CardList
 ### `CardList` API
 Property | Description | Type | Default
 --------  | -----------  | ----- | -----
