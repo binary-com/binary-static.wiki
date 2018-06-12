@@ -1,4 +1,4 @@
-### `CardList` API
+### API
 Property | Description | Type | Default
 --------  | -----------  | ----- | -----
 `data_source` | Array of all row objects | object[] | -
