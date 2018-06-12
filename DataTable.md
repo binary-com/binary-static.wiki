@@ -1,7 +1,6 @@
-# DataTable
 Inspired by [Ant table API](https://ant.design/components/table/#How-To-Use).
 
-### `DataTable` API
+### API
 Property | Description | Type | Default
 --------  | -----------  | ----- | -----
 `data_source` | Array of all row objects | object[] | -
@@ -11,7 +10,7 @@ Property | Description | Type | Default
 `is_full_width` | Applies max width styling to the table. Content is bounded by `$MAX_CONTAINER_WIDTH` sass constant, but row and header backgrounds span full width. | boolean | false
 
 
-### How to use `DataTable`
+### How to use
 
 ```js
 const example_data_source = [
