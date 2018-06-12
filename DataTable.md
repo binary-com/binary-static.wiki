@@ -5,7 +5,7 @@ Property | Description | Type | Default
 --------  | -----------  | ----- | -----
 `data_source` | Array of all row objects | object[] | -
 `columns` | Array of objects that configure columns | object[] | -
-`footer` | Object with `[dataIndex]: 'text'` key-value pairs | object | -
+`footer` | Object with `[data_index]: 'text'` key-value pairs | object | -
 `has_fixed_header` | Bool that controls fixed header | boolean | false
 `is_full_width` | Applies max width styling to the table. Content is bounded by `$MAX_CONTAINER_WIDTH` sass constant, but row and header backgrounds span full width. | boolean | false
 
@@ -27,20 +27,20 @@ const example_data_source = [
 const example_columns = [
     {
         title: 'Name',
-        dataIndex: 'name',
+        data_index: 'name',
     },
     {
         title: 'Second name',
-        dataIndex: 'second_name',
+        data_index: 'second_name',
 
         // optional render cell function
-        renderCell: (data, dataIndex, transaction) => {
-            // data - cell's text value (transaction[dataIndex])
-            // dataIndex - column's dataIndex ('second_name' in this case)
+        renderCell: (data, data_index, transaction) => {
+            // data - cell's text value (transaction[data_index])
+            // data_index - column's data_index ('second_name' in this case)
             // transaction - row object
             // return a modified <td>
 
-            return <td className={dataIndex} key={dataIndex}>{data}!!!</td>
+            return <td className={data_index} key={data_index}>{data}!!!</td>
         }
     },
 ];
@@ -50,7 +50,7 @@ const example_footer = {
 };
 
 <DataTable
-    dataSource={example_data_source}
+    data_source={example_data_source}
     columns={example_columns}
     footer={example_footer}
 />
