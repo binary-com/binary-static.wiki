@@ -10,7 +10,7 @@ Property | Description | Type | Default
 `minDate` | Sets the minimum date | `object\|string` | Unix Epoch (January 1st 1970)
 `mode` | Sets datepicker mode  | `date\|duration` | 'date'
 `name` | Sets datepicker input `name` attribute | string | -
-`onChange` | A callback function, can be executed when the selected date is changed | function() | -
+`onChange` | Callback function for when the selected date is changed | function() | -
 `placeholder` | Sets datepicker input `placeholder` attribute | boolean | false
 `showTodayBtn` | Whether to show "Today" button | boolean | false
 `startDate` | Sets the start date | string | false
